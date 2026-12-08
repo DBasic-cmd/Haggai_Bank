@@ -26,7 +26,6 @@ const aboutLinks = [
 ];
 
 const resourceLinks = [
-  { label: "Our Resource Center", href: "/resources" },
   { label: "Mortgage Calculator", href: "/resources/mortgage-calculator" },
   { label: "Downloads", href: "/resources/downloads" },
   { label: "FAQs", href: "/resources/faqs" },
