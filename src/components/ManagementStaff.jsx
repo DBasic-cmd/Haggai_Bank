@@ -11,36 +11,36 @@ export const managementStaff = [
     hasProfile: true,
     text: `
 
-Mrs. Kofoworola Owode, Managing Director/Chief Executive Officer of Haggai Mortgage Bank Limited, has over three decades of managerial, strategic business development, and leadership experience in mortgage banking and financial services.
-
-She was appointed as the MD/CEO in 2022, and has proven track record in driving revenue growth, optimizing operational performance, and leading high-performing teams across corporate and mortgage banking environments.
-
+Mrs. Kofoworola Owode, Managing Director/Chief Executive Officer of Haggai Mortgage Bank Limited, has over three decades of managerial, strategic business development and leadership experience in mortgage banking and financial services.
+She was appointed as the MD/CEO in 2022, and has proven track record in driving revenue growth, optimizing operational performance and leading high-performing teams across corporate and mortgage banking environments.
 Adept at navigating regulatory landscapes, strengthening risk management frameworks and executing large-scale transformation initiatives aligned with organizational goals, she has supported many intending individuals, religious and corporate home/structure owners, to achieve their heart desires through strategic and reasonable offers.
-
 She has several achievements to her credit, as enumerated below:
-
 · Directed multi-functional teams across credit, sales, risk, and operations to streamline processes and enhance customer experience.
 · Spearheaded digital transformation initiatives that reduced operational costs and improved service delivery efficiency at Haggai Mortgage Bank Limited.
 · Built and maintained relationships with key corporate clients, institutional investors, and regulatory bodies.
 · Led negotiations on major corporate and project financing deals.
-
-Mrs. Owode holds a bachelor’s degree in economics from the prestigious University of Lagos, Akoka. She is a member of several professional bodies, just to mention a few:
+Mrs. Owode holds a bachelor’s degree in Economics from the prestigious University of Lagos, Akoka. She is a member of several professional bodies, just to mention a few:
 
 · Fellow, Chattered Institute of Bankers of Nigeria (FCIBN).
+
 · Fellow, National Institute of Credit Administration (FICA).
+
 · Fellow, Association of Enterprise Risk Management Professionals.
+
 · Associate Member, Institute of Chattered Economics of Nigeria.
+
 · Member, Statutory Audit Committee - Nigerian Mortgage Refinance Company (NMRC).
+
 · Associate Member, Chattered Institute of Directors (IOD).
+
 · Member, Complaints & Compliance Committee (MBAN).
 
-Mrs. Owode is known as an audacious and strategic thinker, strong communicator, data-driven decision-maker, collaborative leader, resilient and committed to ethical banking and sustainable growth.
+She is known as an audacious and strategic thinker, strong communicator, data-driven decision-maker, collaborative leader, resilient and committed to ethical banking and sustainable growth.
 
 Beyond the boardroom, she is an ordained Assistant Pastor in the Redeemed Christian Church of God (RCCG ); a passionate coach and mentor on several platforms especially youth mentorship, community development and decent housing advocacy.
 
-She has attended several trainings and development programs locally and overseas and also provides advisories at different levels.
-
-Mrs Owode is married with children.`,
+ She has attended several leadership and management training programs of leading international business schools and institutions and also provides advisories at different levels.
+`,
   },
   {
     name: "Mr. Eugene Awadje",
