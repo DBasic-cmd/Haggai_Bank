@@ -26,7 +26,7 @@ Mr. Akabueze holds a Bachelor of Science (B.Sc.) degree in Accounting from Unive
   {
     name: "Mrs. Kofoworola Owode",
     role: "MD/CEO",
-    image: "/images/management/kofoworola-owode.jpeg",
+    image: "/images/management/Kofoworola Owode.jpeg",
     slug: "kofoworola-owode",
     hasProfile: true,
     imagePosition: "center 18%",
@@ -201,7 +201,7 @@ const BoardOfDirectors = () => {
                   className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   style={{
                     objectPosition:
-                    member.imagePosition || "center center",
+                      member.imagePosition || "center center",
                   }}
                 />
               </div>
