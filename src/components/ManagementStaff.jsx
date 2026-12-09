@@ -6,7 +6,7 @@ export const managementStaff = [
   {
     name: "Mrs. Kofoworola Owode",
     role: "MD/CEO",
-    image: "/images/management/kofoworola-owode.jpeg",
+    image: "/images/management/Kofoworola Owode.jpeg",
     slug: "kofoworola-owode",
     hasProfile: true,
     text: `
